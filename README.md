@@ -2,8 +2,9 @@
 
 Alternative source for RPi/Broadcom/Cypress/Synaptics firmwares:
 
-WiFi: https://github.com/RPi-Distro/firmware-nonfree/tree/bookworm/debian/config/brcm80211  
-Bluetooth: https://github.com/RPi-Distro/bluez-firmware/tree/bookworm/debian/firmware
+WiFi: [https://github.com/RPi-Distro/firmware-nonfree/tree/trixie/debian/added-firmware](https://github.com/RPi-Distro/firmware-nonfree/tree/trixie/debian/added-firmware)
+
+Bluetooth: [https://github.com/RPi-Distro/bluez-firmware/tree/pios/trixie/debian/firmware](https://github.com/RPi-Distro/bluez-firmware/tree/pios/trixie/debian/firmware)
 
 # License
 
